@@ -7,10 +7,16 @@ Get the bounding box and the perimeter of the project do following the [README i
 
 There is several ways to get the OSM data, so the following sub-section are exclusives.
 
-#### Quick OSM (QGIS plugin)
+### Quick OSM (QGIS plugin)
 
+Open QGIS and load the perimeter (this json file is a vector layer as another).
 
-#### [HOT Export Tool](https://export.hotosm.org)
+If it has done before, install the Quick OSM plugin.
+After installing this, a white magnifying glass on a green background will appear in the panels below the menus.
+
+TO BE CONTINUED
+
+### [HOT Export Tool](https://export.hotosm.org)
 
 **WARNING 1** : This solution can take a lot of time, it depends of the server loading.
 
