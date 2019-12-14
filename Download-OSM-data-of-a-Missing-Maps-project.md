@@ -20,9 +20,16 @@ Open the plugin and put
 * the perimeter layer as argument of the _layer extend_
 Finally run the query
 
-[IMAGE]
+![](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/doc/wiki/quick_osm_1.png)
 
-[IMAGE]
+The bottom of the Window show you the progress and you will have something like that at the end : 
+
+![](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/doc/wiki/quick_osm_2.png)
+
+A temporary layer has been created. It is important to save as/export it in a file.
+Do not forget to use the nomenclature used by your team.
+
+Repeat the operation with the other OSM tags (for example landuse, natural, water and highway).
 
 ### [HOT Export Tool](https://export.hotosm.org)
 
@@ -35,29 +42,31 @@ It will ask after an e-mail address to say you when the export is completed.
 
 Copy-paste the bounding box at the upper right of the page in the search bar.
 
-[IMAGE]
+![](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/doc/wiki/hot_export_tool_1.png)
 
 At left of the page put a Name and a Project, then click on Next.
 
-[IMAGE]
+![](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/doc/wiki/hot_export_tool_2.png)
 
 Choose the export format, shapefile for example.
 
-[IMAGE]
+![](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/doc/wiki/hot_export_tool_3.png)
 
 Choose the tag to export (buildings, land use, natural and water for example).
 The best thing is to load a configuration created by your team to standardize the data.
 
-[IMAGE]
+![](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/doc/wiki/hot_export_tool_4.png)
 
 Read the summary and choose the options.
 You can put nothing or just publish the export to let other people get information on the current server loading.
 
-[IMAGE]
+![](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/doc/wiki/hot_export_tool_5.png)
 
 After creating the export, you are direct to export page.
 You can copy-paste this URL to consult this export later, in all case you will receive an e-mail when it was completed.
-[IMAGE]
+![](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/doc/wiki/hot_export_tool_6.png)
 
 # Historical OSM data
+In this section you will know how to get OSM data before and during the Missing Maps project to visualize the evolution.
+
 Coming in future versions, please be patient
