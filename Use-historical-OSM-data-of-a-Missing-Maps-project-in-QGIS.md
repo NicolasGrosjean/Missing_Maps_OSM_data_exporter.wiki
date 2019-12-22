@@ -6,6 +6,7 @@ Get the historical OSM data of the project do following the [README instructions
 * [OPTIONNAL] Open an OSM map with QuickMapServices to compare it with the data and have the OSM projection
 * Search the directory of the software in the project and go to the project data directory.
 You will have something like this
+
 ![QGIS explorer](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/doc/wiki/qgis_explorer.png)
 * Double click on the perimeter file (*KEN_Kakuma-2-3_perimeter.json* in this example)
 * Right click on the layer to zoom on it
