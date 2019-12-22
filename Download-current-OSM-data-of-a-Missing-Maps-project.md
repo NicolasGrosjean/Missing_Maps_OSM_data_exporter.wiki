@@ -1,13 +1,11 @@
-# Current OSM data
-
-## Prerequisites
+# Prerequisites
 Get the bounding box and the perimeter of the project do following the [README instructions](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/README.md) with the help of the project id which can be found in the [HOT tasking manager](https://tasks.hotosm.org/contribute).
 
-## Get OSM data
+# Get OSM data
 
 There is several ways to get the OSM data, so the following sub-section are exclusives.
 
-### Quick OSM (QGIS plugin)
+## Quick OSM (QGIS plugin)
 
 Open QGIS and load the perimeter (this json file is a vector layer as another).
 
@@ -31,7 +29,7 @@ Do not forget to use the nomenclature used by your team.
 
 Repeat the operation with the other OSM tags (for example landuse, natural, water and highway).
 
-### [HOT Export Tool](https://export.hotosm.org)
+## [HOT Export Tool](https://export.hotosm.org)
 
 **WARNING 1** : This solution can take a lot of time, it depends of the server loading. It can take hours !
 
@@ -65,8 +63,3 @@ You can put nothing or just publish the export to let other people get informati
 After creating the export, you are direct to export page.
 You can copy-paste this URL to consult this export later, in all case you will receive an e-mail when it was completed.
 ![](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/doc/wiki/hot_export_tool_6.png)
-
-# Historical OSM data
-In this section you will know how to get OSM data before and during the Missing Maps project to visualize the evolution.
-
-Coming in future versions, please be patient
