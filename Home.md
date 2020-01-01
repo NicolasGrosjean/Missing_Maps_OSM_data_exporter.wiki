@@ -4,7 +4,7 @@ The objective of this wiki is to provide you more explanation about the project 
 
 # Documentation
 * [Download current OSM data of a Missing Maps project](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/wiki/Download-current-OSM-data-of-a-Missing-Maps-project)
-* [Use historical OSM data of a Missing Maps project](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/wiki/Use-historical-OSM-data-of-a-Missing-Maps-project)
+* [Use historical OSM data of a Missing Maps project in QGIS](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/wiki/Use-historical-OSM-data-of-a-Missing-Maps-project-in-QGIS)
 
 # Motivation
 The CartONG Missing Maps team want to conclude a Missing Maps project by a map done with QGIS.
