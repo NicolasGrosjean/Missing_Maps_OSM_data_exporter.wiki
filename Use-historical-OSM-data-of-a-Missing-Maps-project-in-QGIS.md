@@ -29,7 +29,7 @@ In our example, we keep only 9 amenity polygons.
 If you want a map at the middle of the project, for example the elements at the 1st July 2019.
 You can filter on the expression
 
-> "@validFrom" < '2019-07-02T00:00:00.000' and "@validTo" >= '2019-07-01T00:00:00.000'
+> "@validFrom" < '2019-07-01T00:00:00.000' and "@validTo" >= '2019-07-01T00:00:00.000'
 
 In our example, we keep only 11 amenity polygons as we can see in the following image.
 ![Select only useful data in attribute table](https://github.com/NicolasGrosjean/Missing_Maps_OSM_data_exporter/blob/master/doc/wiki/selection_in_attribute_table.png)
